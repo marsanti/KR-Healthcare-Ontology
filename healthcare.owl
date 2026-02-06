@@ -1,0 +1,1610 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/marsanti/ontologies/2026/0/healthcare"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/marsanti/ontologies/2026/0/healthcare">
+    <Prefix name="" IRI="http://www.semanticweb.org/marsanti/ontologies/2026/0/healthcare/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AdministrativeOffice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdministrativeStaff"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnatomicalStructure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BiologicalSample"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BiopsySample"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BloodSample"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChronicDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CleaningStaff"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalDocument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalPriority"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeliveryStaff"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DiagnosticProcedure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DiagnosticTool"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DischargeSummary"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Disease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Doctor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Drug"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Employee"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Encounter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HealthcareFinancing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hospital"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HospitalDepartment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HospitalManager"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ImagingDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Implant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InfectiousDisease"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InfectiousPatient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Infrastructure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Injury"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InsuranceCompany"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LabReport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Limb"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ManualInstrument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicalCondition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicalDevice"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicalStaff"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nurse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Organ"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Organization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Patient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Person"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prescription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PrivateInsurance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PublicHealthPlan"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Receptionist"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RegulatoryBody"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Room"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SelfPay"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Surgery"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SurgicalPatient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SurgicalUrgency"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Symptom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Therapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Tissue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TriageCategory"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#DeviceLocatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#SampleLocatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affects"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#connectedTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#contains"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#containsDevice"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#containsSample"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#coveredBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#deliveredTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#detects"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#diagnoses"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#extractedFrom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#generatesDocument"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDepartment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPriority"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasRoom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAffectedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isPrescribedFor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isTreatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#issuedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#manages"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#occupies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#partOfDepartment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#partOfHospital"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#performs"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#prescribes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#suffersFrom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#transports"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#treats"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#undergoes"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#IDcardNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#admissionTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#birthDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#bloodType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dischargeTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#documentCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dosageQuantity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#employeeID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#expirationDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#firstName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#floorNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isCritical"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isOperational"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lastName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#policyNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#requiresPrescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roomNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#serialNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#severityLevel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Anatomy_Heart"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BloodTest"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CodeRed"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Company_Allianz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Condition_COVID_19"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Department_of_Radiology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Device_MRI_Scanner_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hospital_Fracastoro"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Implant_Pacemaker"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Policy_Gold_Plan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prescription_Document"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Report_BloodTest_Result"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Room_Radiology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sample_Blood_Mario_Rossi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Surgery_Pacemaker_Install"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#BloodTypeEnum"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#IDCardNumberString"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#SeverityScale"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#InfectiousPatient"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Patient"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#suffersFrom"/>
+                <Class IRI="#InfectiousDisease"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#SurgicalPatient"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Patient"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#undergoes"/>
+                <Class IRI="#Surgery"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AdministrativeOffice"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AdministrativeStaff"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BiopsySample"/>
+        <Class IRI="#BiologicalSample"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BloodSample"/>
+        <Class IRI="#BiologicalSample"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChronicDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CleaningStaff"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeliveryStaff"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiagnosticProcedure"/>
+        <Class IRI="#ClinicalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DiagnosticTool"/>
+        <Class IRI="#MedicalDevice"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DischargeSummary"/>
+        <Class IRI="#ClinicalDocument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Disease"/>
+        <Class IRI="#MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Doctor"/>
+        <Class IRI="#MedicalStaff"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Doctor"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#prescribes"/>
+            <Class IRI="#Drug"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Drug"/>
+        <Class IRI="#Therapy"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Drug"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="#dosageQuantity"/>
+            <Datatype abbreviatedIRI="xsd:int"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Employee"/>
+        <Class IRI="#Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Encounter"/>
+        <Class IRI="#ClinicalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Encounter"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#hasPriority"/>
+            <Class IRI="#TriageCategory"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Hospital"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HospitalDepartment"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HospitalManager"/>
+        <Class IRI="#AdministrativeStaff"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ImagingDevice"/>
+        <Class IRI="#DiagnosticTool"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Implant"/>
+        <Class IRI="#MedicalDevice"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfectiousDisease"/>
+        <Class IRI="#Disease"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InfectiousPatient"/>
+        <Class IRI="#Patient"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Injury"/>
+        <Class IRI="#MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InsuranceCompany"/>
+        <Class IRI="#Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LabReport"/>
+        <Class IRI="#ClinicalDocument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Limb"/>
+        <Class IRI="#AnatomicalStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ManualInstrument"/>
+        <Class IRI="#DiagnosticTool"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MedicalStaff"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Nurse"/>
+        <Class IRI="#MedicalStaff"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Organ"/>
+        <Class IRI="#AnatomicalStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Patient"/>
+        <Class IRI="#Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Person"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="#IDcardNumber"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prescription"/>
+        <Class IRI="#ClinicalDocument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PrivateInsurance"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicHealthPlan"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Receptionist"/>
+        <Class IRI="#AdministrativeStaff"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RegulatoryBody"/>
+        <Class IRI="#Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Room"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SelfPay"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Surgery"/>
+        <Class IRI="#ClinicalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SurgicalPatient"/>
+        <Class IRI="#Patient"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SurgicalUrgency"/>
+        <Class IRI="#ClinicalPriority"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Symptom"/>
+        <Class IRI="#MedicalCondition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tissue"/>
+        <Class IRI="#AnatomicalStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TriageCategory"/>
+        <Class IRI="#ClinicalPriority"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AdministrativeOffice"/>
+        <Class IRI="#Hospital"/>
+        <Class IRI="#HospitalDepartment"/>
+        <Class IRI="#Room"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AdministrativeStaff"/>
+        <Class IRI="#CleaningStaff"/>
+        <Class IRI="#DeliveryStaff"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#AnatomicalStructure"/>
+        <Class IRI="#BiologicalSample"/>
+        <Class IRI="#ClinicalDocument"/>
+        <Class IRI="#ClinicalEvent"/>
+        <Class IRI="#ClinicalPriority"/>
+        <Class IRI="#HealthcareFinancing"/>
+        <Class IRI="#Infrastructure"/>
+        <Class IRI="#MedicalCondition"/>
+        <Class IRI="#MedicalDevice"/>
+        <Class IRI="#Organization"/>
+        <Class IRI="#Person"/>
+        <Class IRI="#Therapy"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#BiopsySample"/>
+        <Class IRI="#BloodSample"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ChronicDisease"/>
+        <Class IRI="#InfectiousDisease"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CleaningStaff"/>
+        <Class IRI="#MedicalStaff"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DeliveryStaff"/>
+        <Class IRI="#MedicalStaff"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DiagnosticProcedure"/>
+        <Class IRI="#Encounter"/>
+        <Class IRI="#Surgery"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DiagnosticTool"/>
+        <Class IRI="#Implant"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DischargeSummary"/>
+        <Class IRI="#LabReport"/>
+        <Class IRI="#Prescription"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Disease"/>
+        <Class IRI="#Injury"/>
+        <Class IRI="#Symptom"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Doctor"/>
+        <Class IRI="#Nurse"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#HospitalManager"/>
+        <Class IRI="#Nurse"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ImagingDevice"/>
+        <Class IRI="#ManualInstrument"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InsuranceCompany"/>
+        <Class IRI="#RegulatoryBody"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Limb"/>
+        <Class IRI="#Organ"/>
+        <Class IRI="#Tissue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#MedicalStaff"/>
+        <Class IRI="#Receptionist"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#PrivateInsurance"/>
+        <Class IRI="#PublicHealthPlan"/>
+        <Class IRI="#SelfPay"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#SurgicalUrgency"/>
+        <Class IRI="#TriageCategory"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Organ"/>
+        <NamedIndividual IRI="#Anatomy_Heart"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DiagnosticProcedure"/>
+        <NamedIndividual IRI="#BloodTest"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TriageCategory"/>
+        <NamedIndividual IRI="#CodeRed"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InsuranceCompany"/>
+        <NamedIndividual IRI="#Company_Allianz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InfectiousDisease"/>
+        <NamedIndividual IRI="#Condition_COVID_19"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DeliveryStaff"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HospitalDepartment"/>
+        <NamedIndividual IRI="#Department_of_Radiology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ImagingDevice"/>
+        <NamedIndividual IRI="#Device_MRI_Scanner_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Doctor"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Drug"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Encounter"/>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Hospital"/>
+        <NamedIndividual IRI="#Hospital_Fracastoro"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Implant"/>
+        <NamedIndividual IRI="#Implant_Pacemaker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PrivateInsurance"/>
+        <NamedIndividual IRI="#Policy_Gold_Plan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prescription"/>
+        <NamedIndividual IRI="#Prescription_Document"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LabReport"/>
+        <NamedIndividual IRI="#Report_BloodTest_Result"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Room"/>
+        <NamedIndividual IRI="#Room_Radiology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#BloodSample"/>
+        <NamedIndividual IRI="#Sample_Blood_Mario_Rossi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Surgery"/>
+        <NamedIndividual IRI="#Surgery_Pacemaker_Install"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#generatesDocument"/>
+        <NamedIndividual IRI="#BloodTest"/>
+        <NamedIndividual IRI="#Report_BloodTest_Result"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#transports"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasRoom"/>
+        <NamedIndividual IRI="#Department_of_Radiology"/>
+        <NamedIndividual IRI="#Room_Radiology"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isLocatedIn"/>
+        <NamedIndividual IRI="#Device_MRI_Scanner_1"/>
+        <NamedIndividual IRI="#Room_Radiology"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#prescribes"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#treats"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#deliveredTo"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+        <NamedIndividual IRI="#Hospital_Fracastoro"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isPrescribedFor"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#generatesDocument"/>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+        <NamedIndividual IRI="#Prescription_Document"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPriority"/>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+        <NamedIndividual IRI="#CodeRed"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDepartment"/>
+        <NamedIndividual IRI="#Hospital_Fracastoro"/>
+        <NamedIndividual IRI="#Department_of_Radiology"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#undergoes"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+        <NamedIndividual IRI="#Surgery_Pacemaker_Install"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#coveredBy"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <NamedIndividual IRI="#Policy_Gold_Plan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#suffersFrom"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <NamedIndividual IRI="#Condition_COVID_19"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#undergoes"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#issuedBy"/>
+        <NamedIndividual IRI="#Policy_Gold_Plan"/>
+        <NamedIndividual IRI="#Company_Allianz"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#extractedFrom"/>
+        <NamedIndividual IRI="#Sample_Blood_Mario_Rossi"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affects"/>
+        <NamedIndividual IRI="#Surgery_Pacemaker_Install"/>
+        <NamedIndividual IRI="#Anatomy_Heart"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isCritical"/>
+        <NamedIndividual IRI="#Condition_COVID_19"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#severityLevel"/>
+        <NamedIndividual IRI="#Condition_COVID_19"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#birthDate"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1976-06-21T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#employeeID"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+        <Literal>DEL-99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#firstName"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+        <Literal>John</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lastName"/>
+        <NamedIndividual IRI="#Courier_JohnSaints"/>
+        <Literal>Saints</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isOperational"/>
+        <NamedIndividual IRI="#Device_MRI_Scanner_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#serialNumber"/>
+        <NamedIndividual IRI="#Device_MRI_Scanner_1"/>
+        <Literal>MRI-SIEMENS-001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#IDcardNumber"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <Literal>GRGHSO59H11Z404H</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#birthDate"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1959-06-11T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#employeeID"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <Literal>DOC-001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#firstName"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <Literal>Gregory</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lastName"/>
+        <NamedIndividual IRI="#Dr_GregoryHouse"/>
+        <Literal>House</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dosageQuantity"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#expirationDate"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2027-01-01T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#requiresPrescription"/>
+        <NamedIndividual IRI="#Drug_Penicillin_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#admissionTime"/>
+        <NamedIndividual IRI="#Encounter_ER_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-02-05T10:30:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#isOperational"/>
+        <NamedIndividual IRI="#Implant_Pacemaker"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#serialNumber"/>
+        <NamedIndividual IRI="#Implant_Pacemaker"/>
+        <Literal>PM-998877</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#IDcardNumber"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+        <Literal>BNCLGU96R22F205Z</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#birthDate"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1996-10-22T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#firstName"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+        <Literal>Luigi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lastName"/>
+        <NamedIndividual IRI="#Patient_LuigiBianchi"/>
+        <Literal>Bianchi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#IDcardNumber"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <Literal>RSSMRA70A01H501S</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#birthDate"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">1970-01-01T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#firstName"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <Literal>Mario</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lastName"/>
+        <NamedIndividual IRI="#Patient_MarioRossi"/>
+        <Literal>Rossi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#policyNumber"/>
+        <NamedIndividual IRI="#Policy_Gold_Plan"/>
+        <Literal>POL-555-XYZ</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#documentCode"/>
+        <NamedIndividual IRI="#Report_BloodTest_Result"/>
+        <Literal>LAB-2026-X</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#floorNumber"/>
+        <NamedIndividual IRI="#Room_Radiology"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">-1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#bloodType"/>
+        <NamedIndividual IRI="#Sample_Blood_Mario_Rossi"/>
+        <Literal>0-</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#expirationDate"/>
+        <NamedIndividual IRI="#Sample_Blood_Mario_Rossi"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-02-10T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#DeviceLocatedIn"/>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#SampleLocatedIn"/>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#containsDevice"/>
+        <ObjectProperty IRI="#contains"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#containsSample"/>
+        <ObjectProperty IRI="#contains"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDepartment"/>
+        <ObjectProperty IRI="#contains"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasRoom"/>
+        <ObjectProperty IRI="#contains"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#partOfDepartment"/>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#partOfHospital"/>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#DeviceLocatedIn"/>
+        <ObjectProperty IRI="#containsDevice"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#SampleLocatedIn"/>
+        <ObjectProperty IRI="#containsSample"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#affects"/>
+        <ObjectProperty IRI="#isAffectedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#contains"/>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasRoom"/>
+        <ObjectProperty IRI="#partOfDepartment"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <ObjectProperty IRI="#treats"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#extractedFrom"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasPriority"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isPrescribedFor"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#issuedBy"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#partOfDepartment"/>
+    </FunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#generatesDocument"/>
+    </InverseFunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#hasDepartment"/>
+    </InverseFunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#connectedTo"/>
+    </SymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#contains"/>
+    </TransitiveObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#isLocatedIn"/>
+    </TransitiveObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#partOfHospital"/>
+    </TransitiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#DeviceLocatedIn"/>
+        <Class IRI="#MedicalDevice"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#SampleLocatedIn"/>
+        <Class IRI="#BiologicalSample"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affects"/>
+        <ObjectUnionOf>
+            <Class IRI="#MedicalCondition"/>
+            <Class IRI="#Surgery"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#connectedTo"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#containsDevice"/>
+        <ObjectUnionOf>
+            <Class IRI="#Hospital"/>
+            <Class IRI="#HospitalDepartment"/>
+            <Class IRI="#Room"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#containsSample"/>
+        <ObjectUnionOf>
+            <Class IRI="#Hospital"/>
+            <Class IRI="#HospitalDepartment"/>
+            <Class IRI="#Room"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#coveredBy"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#deliveredTo"/>
+        <ObjectUnionOf>
+            <Class IRI="#BiologicalSample"/>
+            <Class IRI="#Drug"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#detects"/>
+        <Class IRI="#MedicalDevice"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#diagnoses"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#extractedFrom"/>
+        <Class IRI="#BiologicalSample"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#generatesDocument"/>
+        <Class IRI="#ClinicalEvent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDepartment"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPriority"/>
+        <Class IRI="#Encounter"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasRoom"/>
+        <Class IRI="#HospitalDepartment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isAffectedBy"/>
+        <Class IRI="#AnatomicalStructure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isPrescribedFor"/>
+        <Class IRI="#Therapy"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#issuedBy"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#manages"/>
+        <Class IRI="#HospitalManager"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#occupies"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#partOfDepartment"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#partOfHospital"/>
+        <ObjectUnionOf>
+            <Class IRI="#AdministrativeOffice"/>
+            <Class IRI="#HospitalDepartment"/>
+            <Class IRI="#Room"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#performs"/>
+        <Class IRI="#MedicalStaff"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#prescribes"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#suffersFrom"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#transports"/>
+        <Class IRI="#DeliveryStaff"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#treats"/>
+        <Class IRI="#MedicalStaff"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#undergoes"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#DeviceLocatedIn"/>
+        <ObjectUnionOf>
+            <Class IRI="#Hospital"/>
+            <Class IRI="#HospitalDepartment"/>
+            <Class IRI="#Room"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#SampleLocatedIn"/>
+        <ObjectUnionOf>
+            <Class IRI="#Hospital"/>
+            <Class IRI="#HospitalDepartment"/>
+            <Class IRI="#Room"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affects"/>
+        <Class IRI="#AnatomicalStructure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#connectedTo"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#containsDevice"/>
+        <Class IRI="#MedicalDevice"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#containsSample"/>
+        <Class IRI="#BiologicalSample"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#coveredBy"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#deliveredTo"/>
+        <ObjectUnionOf>
+            <Class IRI="#Hospital"/>
+            <Class IRI="#HospitalDepartment"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#detects"/>
+        <Class IRI="#MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#diagnoses"/>
+        <Class IRI="#MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#extractedFrom"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#generatesDocument"/>
+        <Class IRI="#ClinicalDocument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDepartment"/>
+        <Class IRI="#HospitalDepartment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPriority"/>
+        <Class IRI="#ClinicalPriority"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasRoom"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isAffectedBy"/>
+        <ObjectUnionOf>
+            <Class IRI="#MedicalDevice"/>
+            <Class IRI="#Surgery"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isPrescribedFor"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <Class IRI="#MedicalStaff"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#issuedBy"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#manages"/>
+        <Class IRI="#HospitalDepartment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#occupies"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#partOfDepartment"/>
+        <Class IRI="#HospitalDepartment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#partOfHospital"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#performs"/>
+        <Class IRI="#ClinicalEvent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#prescribes"/>
+        <Class IRI="#Therapy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#suffersFrom"/>
+        <Class IRI="#MedicalCondition"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#transports"/>
+        <ObjectUnionOf>
+            <Class IRI="#BiologicalSample"/>
+            <Class IRI="#Drug"/>
+            <Class IRI="#MedicalDevice"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#treats"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#undergoes"/>
+        <Class IRI="#ClinicalEvent"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#IDcardNumber"/>
+        <Class IRI="#Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#admissionTime"/>
+        <Class IRI="#Encounter"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#birthDate"/>
+        <Class IRI="#Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#bloodType"/>
+        <Class IRI="#BloodSample"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dischargeTime"/>
+        <Class IRI="#Encounter"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#documentCode"/>
+        <Class IRI="#ClinicalDocument"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dosageQuantity"/>
+        <Class IRI="#Drug"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#employeeID"/>
+        <Class IRI="#Employee"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#expirationDate"/>
+        <ObjectUnionOf>
+            <Class IRI="#BiologicalSample"/>
+            <Class IRI="#Drug"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#firstName"/>
+        <Class IRI="#Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#floorNumber"/>
+        <Class IRI="#Room"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isCritical"/>
+        <Class IRI="#MedicalCondition"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isOperational"/>
+        <Class IRI="#MedicalDevice"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#lastName"/>
+        <Class IRI="#Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#policyNumber"/>
+        <Class IRI="#HealthcareFinancing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#requiresPrescription"/>
+        <Class IRI="#Drug"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#roomNumber"/>
+        <Class IRI="#Room"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#serialNumber"/>
+        <Class IRI="#MedicalDevice"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#severityLevel"/>
+        <Class IRI="#MedicalCondition"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#IDcardNumber"/>
+        <Datatype IRI="#IDCardNumberString"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#admissionTime"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#birthDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#bloodType"/>
+        <Datatype IRI="#BloodTypeEnum"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dischargeTime"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#documentCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dosageQuantity"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#employeeID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#expirationDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#firstName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#floorNumber"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isCritical"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isOperational"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#lastName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#policyNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#requiresPrescription"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#roomNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#serialNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#severityLevel"/>
+        <Datatype IRI="#SeverityScale"/>
+    </DataPropertyRange>
+    <DatatypeDefinition>
+        <Datatype IRI="#BloodTypeEnum"/>
+        <DataOneOf>
+            <Literal>0+</Literal>
+            <Literal>0-</Literal>
+            <Literal>A+</Literal>
+            <Literal>A-</Literal>
+            <Literal>AB+</Literal>
+            <Literal>AB-</Literal>
+            <Literal>B+</Literal>
+            <Literal>B-</Literal>
+            <Literal>O+</Literal>
+            <Literal>O-</Literal>
+        </DataOneOf>
+    </DatatypeDefinition>
+    <DatatypeDefinition>
+        <Datatype IRI="#IDCardNumberString"/>
+        <DatatypeRestriction>
+            <Datatype abbreviatedIRI="xsd:string"/>
+            <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#length">
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#int">16</Literal>
+            </FacetRestriction>
+        </DatatypeRestriction>
+    </DatatypeDefinition>
+    <DatatypeDefinition>
+        <Datatype IRI="#SeverityScale"/>
+        <DatatypeRestriction>
+            <Datatype abbreviatedIRI="xsd:int"/>
+            <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#int">1</Literal>
+            </FacetRestriction>
+            <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#int">10</Literal>
+            </FacetRestriction>
+        </DatatypeRestriction>
+    </DatatypeDefinition>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
